@@ -1,0 +1,15 @@
+#include <list>      // Включаем заголовочный файл для std::list
+#include <iostream>
+
+int main() {
+    // Создаем список со стартовыми значениями
+    std::list<int> numbers = {10, 20, 30};
+
+    // Выводим элементы списка
+    for (int num : numbers) {
+        std::cout << num << " "; // Вывод: 10 20 30
+    }
+    std::cout << std::endl;
+
+    return 0;
+}
